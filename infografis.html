@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Net Zero Infographic</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background:#f7f7f7; margin:0; padding:24px; color:#111; }
+    .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); }
+    .card { background:#fff; border-radius:12px; padding:16px; box-shadow:0 4px 10px rgba(0,0,0,0.06); }
+    h1, h2, h3 { margin:0 0 8px; }
+    canvas { width:100% !important; height:280px !important; }
+    #map { width:100%; height:320px; border-radius:12px; }
+    .statbox { background:#1f4b99; color:#fff; padding:16px; border-radius:12px; }
+    .tagline { margin-bottom:16px; color:#444; }
+  </style>
+</head>
+<body>
+  <h1>Net Zero: Healthier, Happier Communities</h1>
+  <p class="tagline">Net zero isn’t just about cutting emissions, it’s about improving everyday life.</p>
+
+  <div class="grid">
+    <div class="card statbox">
+      <h3>STAT BOX</h3>
+      <p>46,423 small areas analyzed (2025–2050)</p>
+      <p>All values in € million NPV (2025 base year)</p>
+    </div>
+
+    <div class="card">
+      <h3>Where the Gains Come From</h3>
+      <canvas id="barCategories"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Physical Activity vs Air Quality</h3>
+      <canvas id="scatterHealthAir"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Every Corner Counts (UK)</h3>
+      <div id="map"></div>
+    </div>
+
+    <div class="card">
+      <h3>How Actions Drive Benefits</h3>
+      <canvas id="bubbleActions"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>The Payoff Is Worth It</h3>
+      <canvas id="barCostsBenefits"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Small Steps, Massive Impact</h3>
+      <canvas id="lineYearlyGains"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>The Benefits Keep Growing</h3>
+      <canvas id="lineCompounding"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Better Lives, Cleaner Future</h3>
+      <canvas id="bubbleQualityLife"></canvas>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="infografis.js"></script>
+</body>
+</html>
+
